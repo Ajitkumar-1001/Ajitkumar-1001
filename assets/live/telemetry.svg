@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
   <title id="t">Live GitHub telemetry for Ajitkumar-1001</title>
   <desc id="d">
-    2301 contributions in the last 12 months, current streak 135 days, longest streak 135 days,
-    active on 297 days, busiest day 106. 29 original public repos, 19 stars. Top languages by repo:
-    Python 39%, TypeScript 39%, Jupyter Notebook 33%, CSS 17%, HTML 11%.
+    1160 contributions in the last 12 months, current streak 1 days, longest streak 16 days, active
+    on 180 days, busiest day 55. 29 original public repos, 19 stars. Top languages by repo: Python
+    39%, TypeScript 39%, Jupyter Notebook 33%, CSS 17%, HTML 11%.
   </desc>
   <defs>
     <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
@@ -52,7 +52,7 @@
   <g id="header">
     <text class="txt" x="28" y="40" font-size="22">Live Telemetry<tspan class="mut" font-size="16" dx="14">/ last 12 months</tspan></text>
     <circle class="dot live" cx="999.3" cy="34" r="4" />
-    <text class="end" x="1172" y="40">SYNC: 2026-12-13</text>
+    <text class="end" x="1172" y="40">SYNC: 2026-12-14</text>
     <line class="rule" x1="28" x2="1172" y1="60" y2="60" />
   </g>
   <rect class="card" x="28" y="90" width="1144" height="420" rx="18" />
@@ -61,34 +61,34 @@
     <g class="rise" style="animation-delay:0s">
       <rect class="card" x="52" y="118" width="169" height="116" rx="12" />
       <text x="66" y="148">CONTRIBUTIONS</text>
-      <text class="num" x="66" y="196" font-size="45.5" filter="url(#glow)">2,301</text>
+      <text class="num" x="66" y="196" font-size="45.5" filter="url(#glow)">1,160</text>
       <text class="acc" x="66" y="219">last 12 months</text>
     </g>
     <g class="rise" style="animation-delay:0.06s">
       <rect class="card" x="237" y="118" width="169" height="116" rx="12" />
       <text x="251" y="148">CURRENT STREAK</text>
-      <text class="num" x="251" y="196" font-size="46" filter="url(#glow)">135</text>
-      <text x="344.6" y="196">days</text>
-      <text class="acc" x="251" y="219">since Jul 31</text>
+      <text class="num" x="251" y="196" font-size="46" filter="url(#glow)">1</text>
+      <text x="287.5" y="196">days</text>
+      <text class="acc" x="251" y="219">since Dec 13</text>
     </g>
     <g class="rise" style="animation-delay:0.12s">
       <rect class="card" x="422" y="118" width="169" height="116" rx="12" />
       <text x="436" y="148">LONGEST STREAK</text>
-      <text class="num" x="436" y="196" font-size="46" filter="url(#glow)">135</text>
-      <text x="529.6" y="196">days</text>
-      <text class="acc" x="436" y="219">Jul 31–Dec 12</text>
+      <text class="num" x="436" y="196" font-size="46" filter="url(#glow)">16</text>
+      <text x="501" y="196">days</text>
+      <text class="acc" x="436" y="219">Feb 17–Mar 4</text>
     </g>
     <g class="rise" style="animation-delay:0.18s">
       <rect class="card" x="607" y="118" width="169" height="116" rx="12" />
       <text x="621" y="148">ACTIVE DAYS</text>
-      <text class="num" x="621" y="196" font-size="46" filter="url(#glow)">297</text>
-      <text class="acc" x="621" y="219">of 365 days</text>
+      <text class="num" x="621" y="196" font-size="46" filter="url(#glow)">180</text>
+      <text class="acc" x="621" y="219">of 366 days</text>
     </g>
     <g class="rise" style="animation-delay:0.24s">
       <rect class="card" x="792" y="118" width="169" height="116" rx="12" />
       <text x="806" y="148">BEST DAY</text>
-      <text class="num" x="806" y="196" font-size="46" filter="url(#glow)">106</text>
-      <text class="acc" x="806" y="219">on Sep 28</text>
+      <text class="num" x="806" y="196" font-size="46" filter="url(#glow)">55</text>
+      <text class="acc" x="806" y="219">on Sep 24</text>
     </g>
     <g class="rise" style="animation-delay:0.3s">
       <rect class="card" x="977" y="118" width="169" height="116" rx="12" />
@@ -104,11 +104,11 @@
     <line class="grid" x1="78" x2="666" y1="322" y2="322" />
     <line class="grid" x1="78" x2="666" y1="383" y2="383" />
     <line class="grid" x1="78" x2="666" y1="444" y2="444" />
-    <path fill="url(#area)" d="M78,406.5L98.3,401.8L118.6,354.8L138.8,439.3L159.1,434.6L179.4,439.3L199.7,322L219.9,322L240.2,425.2L260.5,420.5L280.8,415.8L301,439.3L321.3,439.3L341.6,401.8L361.9,439.3L382.1,397.1L402.4,378.3L422.7,397.1L443,429.9L463.2,429.9L483.5,429.9L503.8,439.3L524.1,429.9L544.3,406.5L564.6,439.3L584.9,439.3L605.2,359.5L625.4,434.6L645.7,429.9L666,444L666,444L78,444Z" />
-    <path class="trend draw" pathLength="1" d="M78,406.5L98.3,401.8L118.6,354.8L138.8,439.3L159.1,434.6L179.4,439.3L199.7,322L219.9,322L240.2,425.2L260.5,420.5L280.8,415.8L301,439.3L321.3,439.3L341.6,401.8L361.9,439.3L382.1,397.1L402.4,378.3L422.7,397.1L443,429.9L463.2,429.9L483.5,429.9L503.8,439.3L524.1,429.9L544.3,406.5L564.6,439.3L584.9,439.3L605.2,359.5L625.4,434.6L645.7,429.9L666,444" />
+    <path fill="url(#area)" d="M78,425.2L98.3,439.3L118.6,439.3L138.8,434.6L159.1,439.3L179.4,326.7L199.7,322L219.9,425.2L240.2,444L260.5,415.8L280.8,444L301,444L321.3,429.9L341.6,444L361.9,444L382.1,415.8L402.4,434.6L422.7,444L443,444L463.2,429.9L483.5,444L503.8,444L524.1,444L544.3,444L564.6,444L584.9,439.3L605.2,444L625.4,444L645.7,429.9L666,444L666,444L78,444Z" />
+    <path class="trend draw" pathLength="1" d="M78,425.2L98.3,439.3L118.6,439.3L138.8,434.6L159.1,439.3L179.4,326.7L199.7,322L219.9,425.2L240.2,444L260.5,415.8L280.8,444L301,444L321.3,429.9L341.6,444L361.9,444L382.1,415.8L402.4,434.6L422.7,444L443,444L463.2,429.9L483.5,444L503.8,444L524.1,444L544.3,444L564.6,444L584.9,439.3L605.2,444L625.4,444L645.7,429.9L666,444" />
     <circle class="dot live" cx="666" cy="444" r="5" />
-    <text x="78" y="474">Nov 14</text>
-    <text class="end" x="666" y="474">Dec 13</text>
+    <text x="78" y="474">Nov 15</text>
+    <text class="end" x="666" y="474">Dec 14</text>
   </g>
   <g class="rise" id="languages" style="animation-delay:0.5s">
     <rect class="card" x="708" y="256" width="440" height="232" rx="14" />
