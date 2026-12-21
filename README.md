@@ -1,4 +1,4 @@
-<div align="center">
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000,0b1f3a&height=220&section=header&text=AJITKUMAR&fontSize=56&fontColor=ffffff&animation=fadeIn&desc=AI%20Systems%20Architect%20%7C%20Production%20Infrastructure&descAlign=50&descAlignY=72&descSize=18" alt="AJITKUMAR | AI Systems Architect | Production Infrastructure" />
 
